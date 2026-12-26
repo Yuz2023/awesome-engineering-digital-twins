@@ -45,8 +45,6 @@ Most digital twin demos are 3D dashboards. A twin you can trust and reuse also n
 - [OpenTwins](https://github.com/ertis-research/opentwins) - Platform for composite digital twins with 3D, ML and FMU-based simulation.
 - [DTaaS](https://github.com/INTO-CPS-Association/DTaaS) - Digital Twin as a Service, for building, running and sharing twins and their assets.
 - [WLDT](https://github.com/wldt/wldt-core-java) - White Label Digital Twin framework library.
-- [Open Foundry](https://github.com/syzygyhack/open-foundry) - Ontology platform for operational digital twins.
-- [Twinbase](https://github.com/twinbase/twinbase) - Git-based server for hosting digital twin documents with global identifiers (Digital Twin Web). Low activity, but an important idea.
 
 ## Power Systems
 
@@ -123,8 +121,7 @@ Most digital twin demos are 3D dashboards. A twin you can trust and reuse also n
 
 ## Data Centers
 
-- [OpenDC](https://github.com/atlarge-research/opendc) - Datacenter simulation for workloads, scheduling, energy and carbon.
-- [datacenter-twin-lab](https://github.com/mohammadrezwankhan/datacenter-twin-lab) - Reproducible models of data center power continuity and energy accounting.
+- [OpenDC](https://github.com/atlarge-research/opendc) - Datacenter simulation from workloads to IT power, batteries and carbon emissions.
 - [OCP White Paper: Digital Twins for Data Centers](https://www.opencompute.org/documents/ocp-digital-twin-whitepaper-v1-2-final-pdf/) - Definitions, a level 0 to 5 maturity model, and a survey of relevant standards (2026, CC BY-SA 4.0).
 
 ## Co-Simulation and Modeling Languages
