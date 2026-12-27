@@ -122,6 +122,9 @@ Most digital twin demos are 3D dashboards. A twin you can trust and reuse also n
 ## Data Centers
 
 - [OpenDC](https://github.com/atlarge-research/opendc) - Datacenter simulation from workloads to IT power, batteries and carbon emissions.
+- [ExaDigiT RAPS](https://github.com/ExaDigiT/RAPS) - Supercomputer power simulator that schedules or replays workloads and connects to FMU cooling models.
+- [SustainDC](https://github.com/HewlettPackard/dc-rl) - Gymnasium environments for data center workload scheduling, cooling and battery control.
+- [Sustain-LC](https://github.com/HewlettPackard/sustain-lc) - Benchmark for liquid cooling control, built on a Modelica model of the Frontier supercomputer.
 - [OCP White Paper: Digital Twins for Data Centers](https://www.opencompute.org/documents/ocp-digital-twin-whitepaper-v1-2-final-pdf/) - Definitions, a level 0 to 5 maturity model, and a survey of relevant standards (2026, CC BY-SA 4.0).
 
 ## Co-Simulation and Modeling Languages
